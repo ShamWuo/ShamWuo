@@ -12,7 +12,7 @@
 * **Collaborative AI Specialists**: Create and execute autonomous agents that work alongside you in isolated sandboxes.
 * **Native Desktop, Web, & Mobile Sync**: Available as an offline-first native desktop application, web, and mobile app with real-time sync.
 
-### **Currently Working On for Blueprint...**:
+### **Currently Working On for Blueprint...**
   * **Intelligence on Tiny Compute**  
     Right now, modern AI requires massive, power-hungry cloud supercomputers. We are working to break that barrier: shrinking structured reasoning down so small that it can execute on a **$4 microcontroller (like a Raspberry Pi Pico) or a cheap laptop** with zero internet connection, while working within a knowledge graph that syncs with Blueprint applications.  
 
