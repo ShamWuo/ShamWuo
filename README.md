@@ -1,13 +1,19 @@
 # 👋 Hey there, I'm Sam Wu!
-Ambitious software developer and systems engineer. Building highly reliable frameworks and full-stack applications from Boulder, Colorado.
 
-![TypeScript](https://img.shields.io/badge/Code-TypeScript-informational?style=flat&logo=typescript&color=3178C6)
-![Next.js](https://img.shields.io/badge/Framework-Next.js-informational?style=flat&logo=nextdotjs&color=000000)
-![Tailwind CSS](https://img.shields.io/badge/Style-Tailwind_CSS-informational?style=flat&logo=tailwindcss&color=06B6D4)
-![Supabase](https://img.shields.io/badge/Database-Supabase-informational?style=flat&logo=supabase&color=3ECF8E)
-![Vercel](https://img.shields.io/badge/Deployment-Vercel-informational?style=flat&logo=vercel&color=000000)
-![GitHub](https://img.shields.io/badge/Tools-GitHub-informational?style=flat&logo=github&color=181717)
+**Systems Software Engineer & AI Researcher** based in Boulder, Colorado.  
 
-I take a highly analytical approach to crafting scalable, resilient solutions. I believe in rigorous planning, exhaustive testing, and the power of trial and error to build systems that scale seamlessly. Obsessed with the research; dedicated to the result.
+---
 
-🔭 **Currently building** **[Blueprint](https://bluesc.org)** (also known as Blueprint Nexus), a comprehensive AI workspace that tailors your very own knowledge graph/
+### 🚀 What I'm Building
+
+#### 1. 🌌 [Blueprint Nexus](https://bluesc.org) — *Autonomous Software Architecture Engine*
+* **3D Knowledge Graph**: A 3D WebGL graph where you can transform notes, specs, goals, or dependencies into an interactive 3D universe or switch to a 2D planar. Uses Three.js/WebGL with sub-millisecond topological traversal using recursive SQL CTEs and hybrid GraphRAG over dense 768d vector embeddings.
+* **Adaptive Workspace Layout**: A fully modular sidebar architecture that you can build around your active workflow instead of having to work with rigid navigation.
+* **Collaborative AI Specialists**: Create and execute autonomous agents that work alongside you in isolated sandboxes.
+* **Native Desktop, Web, & Mobile Sync**: Available as an offline-first native desktop application, web, and mobile app with real-time sync.
+
+### **Currently Working On for Blueprint...**:
+  * **Intelligence on Tiny Compute**  
+    Right now, modern AI requires massive, power-hungry cloud supercomputers. We are working to break that barrier: shrinking structured reasoning down so small that it can execute on a **$4 microcontroller (like a Raspberry Pi Pico) or a cheap laptop** with zero internet connection, while working within a knowledge graph that syncs with Blueprint applications.  
+
+    I believe that everyone should have access to this type of personal intelligence. Your thoughts, research, and creative work should live on your machine, under your physical control. The knowledge graph makes it much easier for you and the AI to sort, connect, and relate information.
