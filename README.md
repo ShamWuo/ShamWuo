@@ -1,19 +1,33 @@
-# 👋 Hey there, I'm Sam Wu!
+<p>
+  <a href="https://github.com/shamwuo">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=shamwuo&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115571967%3Fu%3Da50c6d236f510c7944a78308a95a7163924c46cb%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=shamwuo&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115571967%3Fu%3Da50c6d236f510c7944a78308a95a7163924c46cb%26v%3D4&amp;mode=light" alt="shamwuo — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-**Systems Software Engineer & AI Researcher** based in Boulder, Colorado.  
+<p>
+  <a href="https://github.com/shamwuo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shamwuo&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shamwuo&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@shamwuo" height="32"></picture></a>
+  <a href="https://github.com/ShamWuo/Prasic"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shamwuo&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Prasic&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shamwuo&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Prasic&amp;mode=light" alt="Prasic" height="32"></picture></a>
+  <a href="https://github.com/shamwuo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shamwuo&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shamwuo&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
----
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shamwuo&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=shamwuo&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-### 🚀 What I'm Building
+<p>
+  <a href="https://github.com/ShamWuo/Prasic"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=0&amp;r=Prasic&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=0&amp;r=Prasic&amp;mode=light" alt="Prasic" width="49%"></picture></a>&nbsp;<a href="https://github.com/ShamWuo/Neyro"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=1&amp;r=Neyro&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=1&amp;r=Neyro&amp;mode=light" alt="Neyro" width="49%"></picture></a>
+</p>
 
-#### 1. 🌌 [Blueprint Nexus](https://bluesc.org) — *Autonomous Software Architecture Engine*
-* **3D Knowledge Graph**: A 3D WebGL graph where you can transform notes, specs, goals, or dependencies into an interactive 3D universe or switch to a 2D planar. Uses Three.js/WebGL with sub-millisecond topological traversal using recursive SQL CTEs and hybrid GraphRAG over dense 768d vector embeddings.
-* **Adaptive Workspace Layout**: A fully modular sidebar architecture that you can build around your active workflow instead of having to work with rigid navigation.
-* **Collaborative AI Specialists**: Create and execute autonomous agents that work alongside you in isolated sandboxes.
-* **Native Desktop, Web, & Mobile Sync**: Available as an offline-first native desktop application, web, and mobile app with real-time sync.
+<p>
+  <a href="https://github.com/ShamWuo/swux"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=2&amp;r=swux&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=2&amp;r=swux&amp;mode=light" alt="swux" width="49%"></picture></a>&nbsp;<a href="https://github.com/ShamWuo/Serify"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=3&amp;r=Serify&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=3&amp;r=Serify&amp;mode=light" alt="Serify" width="49%"></picture></a>
+</p>
 
-### **Currently Working On for Blueprint...**
-  * **Intelligence on Tiny Compute**  
-    Right now, modern AI requires massive, power-hungry cloud supercomputers. We are working to break that barrier: shrinking structured reasoning down so small that it can execute on a **$4 microcontroller (like a Raspberry Pi Pico) or a cheap laptop** with zero internet connection, while working within a knowledge graph that syncs with Blueprint applications.  
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shamwuo&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=shamwuo&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-    I believe that everyone should have access to this type of personal intelligence. Your thoughts, research, and creative work should live on your machine, under your physical control. The knowledge graph makes it much easier for you and the AI to sort, connect, and relate information.
+<p>
+  <a href="https://github.com/shamwuo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=shamwuo&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=shamwuo&amp;skin=blueprint-cad&amp;mode=light" alt="shamwuo's contribution space shooter" width="100%"></picture></a>
+</p>
+
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shamwuo">GitSkins</a></sub>
