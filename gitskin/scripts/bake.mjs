@@ -11,15 +11,15 @@ fs.mkdirSync(outDir, { recursive: true });
 const username = process.env.GITSKIN_USERNAME || "ShamWuo";
 const tagline =
   process.env.GITSKIN_TAGLINE ||
-  "Builder of Blueprint Nexus, AI systems & developer tools · Boulder, CO";
+  "Building Blueprint Nexus — an AI workspace that adapts to anything.";
 
 const projects = [
   {
     repo: "blueprint-mcp",
     title: "Blueprint Nexus",
     lang: "TypeScript",
-    desc: "Executable architectural contracts, sub-2ms blast-radius checks & epistemic ADR memory for parallel coding agents (.bkn + MCP).",
-    url: "https://github.com/ShamWuo/blueprint-mcp",
+    desc: "An AI workspace that adapts to anything — bringing your projects, knowledge, and tools together in one place.",
+    url: "https://www.bluesc.org",
   },
   {
     repo: "terravex",
@@ -52,13 +52,6 @@ const jobs = [
     type: "skin-link",
     params: { username, k: "flagship", label: "Blueprint Nexus" },
   },
-  {
-    key: "link-web",
-    type: "skin-link",
-    params: { username, k: "web", label: "samuelwu.me" },
-  },
-  { key: "link-repos", type: "skin-link", params: { username, k: "repos" } },
-  { key: "link-location", type: "skin-link", params: { username, k: "location" } },
   {
     key: "head-repos",
     type: "skin-head",
@@ -107,9 +100,6 @@ const profileReadme = `<p>
 <p>
   <a href="https://github.com/${username}">${pic("link-github", `@${username.toLowerCase()}`, 'height="32"')}</a>
   <a href="https://www.bluesc.org">${pic("link-flagship", "Blueprint Nexus", 'height="32"')}</a>
-  <a href="https://samuelwu.me">${pic("link-web", "samuelwu.me", 'height="32"')}</a>
-  <a href="https://github.com/${username}?tab=repositories">${pic("link-repos", "Repositories", 'height="32"')}</a>
-  <a href="https://maps.google.com/?q=Boulder,CO">${pic("link-location", "Boulder, CO", 'height="32"')}</a>
 </p>
 
 <p>

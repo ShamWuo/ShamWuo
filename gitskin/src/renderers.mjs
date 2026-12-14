@@ -114,13 +114,6 @@ export function renderHero(profile, contrib, opts = {}) {
     <circle cx="${pad + 32}" cy="${pad + 34}" r="3.5" fill="${p.accent}"/>
     <text x="${pad + 44}" y="${pad + 37.5}" font-family='${FONT_MONO}' font-size="10" font-weight="600" letter-spacing="1.4" fill="#E4E4E7">${esc(location)}  <tspan fill="#71717A">//</tspan>  <tspan fill="#A1A1AA">${esc(coords)}</tspan></text>
 
-    <!-- Top-right Sunset Theme Pill -->
-    <g transform="translate(${pad + innerW - 166}, ${pad + 20})">
-      <rect width="144" height="24" rx="12" fill="rgba(9,9,11,0.68)" stroke="rgba(255,107,26,0.45)" stroke-width="1"/>
-      <circle cx="14" cy="12" r="4" fill="${p.accent}"/>
-      <text x="25" y="15.5" font-family='${FONT_MONO}' font-size="9" font-weight="700" letter-spacing="1.3" fill="#FAFAFA">ROCKY MTN SUNSET</text>
-    </g>
-
     <!-- Avatar + Name + Handle -->
     ${avatarMarkup}
     <text x="${pad + 96}" y="${pad + 104}" font-family='${FONT_SANS}' font-size="30" font-weight="800" letter-spacing="1.2" fill="#FAFAFA">${esc(name)}</text>
