@@ -124,8 +124,6 @@ const profileReadme = `<p>
     ${pic("activity", `${username}'s contribution horizon`, 'width="100%"')}
   </a>
 </p>
-
-<sub>Boulder Sunset GitSkin · Monochrome + Alpenglow · Self-hosted from Boulder, CO</sub>
 `;
 
 fs.writeFileSync(path.join(outDir, "PROFILE_README_STATIC.md"), profileReadme, "utf8");

@@ -511,7 +511,5 @@ export function renderReadmeMarkdown({
     ${pic("skin-activity", `username=${u}`, `${u}'s contribution horizon`, 'width="100%"', "activity")}
   </a>
 </p>
-
-<sub>Boulder Sunset GitSkin · Monochrome + Alpenglow · Self-hosted</sub>
 `;
 }
