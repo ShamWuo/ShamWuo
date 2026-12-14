@@ -88,8 +88,9 @@ for (const mode of ["dark", "light"]) {
 }
 
 const prefix = process.env.GITSKIN_SVG_PREFIX || "./gitskin/rendered";
+const cacheBust = process.env.GITSKIN_CACHE_BUST || String(Math.floor(Date.now() / 1000));
 const pic = (key, alt, attrs) =>
-  `<picture><source media="(prefers-color-scheme: dark)" srcset="${prefix}/${key}-dark.svg"><img src="${prefix}/${key}-light.svg" alt="${alt}" ${attrs}></picture>`;
+  `<picture><source media="(prefers-color-scheme: dark)" srcset="${prefix}/${key}-dark.svg?v=${cacheBust}"><img src="${prefix}/${key}-light.svg?v=${cacheBust}" alt="${alt}" ${attrs}></picture>`;
 
 const profileReadme = `<p>
   <a href="https://github.com/${username}">
