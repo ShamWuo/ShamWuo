@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="32" viewBox="0 0 148 32" role="img" aria-label="Blueprint Nexus">
+  <rect x="0.75" y="0.75" width="146.5" height="30.5" rx="6" fill="#141418" stroke="#2E2E34" stroke-width="1.1"/>
+  <path d="M16 10.5l1.65 3.35 3.7.54-2.68 2.61.63 3.68L16 18.95l-3.3 1.73.63-3.68-2.68-2.61 3.7-.54z" fill="#FF6B1A"/>
+  <text x="29" y="20" font-family='"JetBrains Mono", "SFMono-Regular", ui-monospace, Consolas, "Liberation Mono", Menlo, monospace' font-size="11.2" font-weight="700" letter-spacing="0.2" fill="#FAFAFA">Blueprint Nexus</text>
+</svg>

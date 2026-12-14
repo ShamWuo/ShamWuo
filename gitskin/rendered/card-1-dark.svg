@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="417" height="198" viewBox="0 0 417 198" role="img" aria-label="Terravex">
+  <title>Terravex — TypeScript</title>
+  <defs>
+    <clipPath id="card-clip-1-dark">
+      <rect x="1" y="1" width="415" height="196" rx="9"/>
+    </clipPath>
+    <linearGradient id="card-fade-1-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111114" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#111114" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#111114" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="card-top-1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF6B1A"/>
+      <stop offset="65%" stop-color="#FF8C38" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FF6B1A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="415.5" height="196.5" rx="9.5" fill="#111114" stroke="#27272A" stroke-width="1"/>
+
+  <g clip-path="url(#card-clip-1-dark)">
+    <!-- Subtle Nano Banana mountain ridge texture along bottom edge -->
+    <image href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5Ojf/2wBDAQoKCg0MDRoPDxo3JR8lNzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzf/wAARCABaAaEDASIAAhEBAxEB/8QAGwAAAwEBAQEBAAAAAAAAAAAAAQIDAAQFBgf/xAA3EAACAQMBBQUHAwQCAwAAAAAAAQIDERIEEyExUZEFQVJhcQYUIiMyQoFTYnIzobHBFeFDktH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQMC/8QAJREBAAEEAgEEAgMAAAAAAAAAAAECAxESE1EUBBUhMZGhQVLB/9oADAMBAAIRAxEAPwD8zSGUR1EZRKhFEKiOojKIE1EOJTEOIVNRDiUxDiBLEOJXE2IEsTYlsTYgRxNiWxNgBLE2JbE2IEcTYlsDYARxNiWwNgBDE2JbE2AEcTWK4mwAliDEtiDECVjWK4gxAlY1imJsQJ2NYpibECVjWK4gxCJ2BYribEKlY1imJsQiVjWKYmxAniCxWwMQJWNYpiawErAsUaNYCTQGimIGgJtCtFWhWgJNCtFWhWgJ2MPj5GA7kh0hUxkyKZIKiC4yYBxComTGTACiHEKYUwBiHEKGQCKIcR0EBMTYlEg2AliHEpYOIEsTYlsTYgRxNiWxNiBDE2JbA2IEcAYF8QYgRwBgXxA4gQwBiXsDECOAMC2IGgJYgcStgNATxBiUsBgJYGI4AFsbEYDYC2NYNzXAWxrBuC4AaBYNwXAFgNBbA2UK0BoLYGwA0K0M2K2AjQrQ7YrYC2MC5gOtMKZ5ctfWe6KjH0VxFqtQnfayfkyD2FIZSPNp9oyX9Smpeadik+0I2+XTbf7nYD0FIZSPGnra8tycY/xQq1eoTXzXu8kB7maGU0eXR7QTaVaFuco//DrWp0+/50dyuB1KaGzR5lTtGnGVoQlOPe+Bzz7SruXwRhGPJq4HuKaCpo8il2m0vm07+cX/AKOqlraFSyVRRfKW4DvVRBzRNU6jV8XbnYOyqJfRLoTaF1lRSQykiOM/C+hsZ+F9CbQusrqSDmiDjVX2S6Gxq8dnLoNoNZXyQckc72i+xi3q+B9BtBrLqyXMGSOf5nhfQ3zPC+g2g1l0ZIDkiPzPDLobGo/tl0G0GsquSA5InhU8EuhtnUf2PoNoXWTtoDkgOlV8EugNlVf/AI5dGNoNJa6BdB2NS18JW9AKjVfCEug2hNZZtCtobY1fBLoK6dTwvoMwayF0KxtlU8L6AdOfhfQbQayVgY2zn4X0Ns5+F9BtBrKYCjpz8L6C7OfhfQZNZIC4+zl4X0Bs5eFlzBrJLguPs5eFg2b5MZg1kjkByH2cuTA6b5MZg1kjkByHdN8mB03yfQZhNZI5C5Dum+QHB8hmDEkchXIdwfIDg+QyYkjkK2O4MVwfIuTBLmDg/MwyYlwqO8OL5BVTmrjqpFlckxNiUTg3xGUb77oKjiFKw75IFn3oIKSfkFw38Ua1lexroDbMDgPGXK4XKy8wqap3G2XIym+SDtOG4I2E8cU2lyvuDDa02nCc424YyaDtf2/3BtW+KYwuXpU/aDtenS2cdU2ucqcZS6tXJVO2e1ajvLW1fSNor+xxbR7vhfUG0374/wBzjjoj+IaTeuTGNp/Looa/WaebqUa9WE3xam3f1uW/5btCc8567UKS783Y5IWn9Mt/JjulJcUXSnpzFdURjL19L7TdoUbbWrQ1EeVWmr9VZnrU/bPSONqmgcZd7jZo+PcJcgbN+ZjV6W1V8zDej1t+iMRV+fl9e/bPTN/DoYpfudv9HTR9p9PUjd6VR9Pi/wAHw+zfIGD7ro58Oz079wv9/qH3a9pdO5Ne648m47gP2n06Ta06du5RZ8TF1UrZya5N3HhKV/ii/Vbh4dnpfcL/AH+n1dX2teLVHs6Kl3Oct3RHk6nt/tWtK8a6pLw0qaX/AGcUMpWtVkv5I6oUK+7fGS/id0+ntU/VLKv1d+v7q/wmm7a7T01RzWpnO/GNX44v8MTXdq6/XLGvXkoeCmsI9FxOmWmqJXdK3myEaFSbbpuEkuKjvNOOjOcfLLluY12nDio1q+nllQrVKb5wk0dFftXtCvS2VXVVZQ70t1/W3E6o6Vy+qFmF6F+F9CzTTM5mEiuqIxEvJhKrTkpU6k4S5xk0enpO39fplaU4148qsb/34meks7WFlo7b2rLzFVFNX3BRcronNM4ddT2p1bSw02njzvFu4Ye09Zv5mko2/bc4fdN3C6FlQS42Rn49vpt5d7+z2I+0tJ8aCj+LlqfbUa/9ONG/J7mfPPTeQr075E8e30vmXu30FTtulTljPYX8rv8AwCXbVFK7ent5M+demkL7qy8FHR5d3t9D/wA1QfCVD+4H21QbxUqFz556aQPd5chwUdJ5V3t9Gu0FJ7o0H6SQXrJfp0z5zYPkFUXe+9F4aU8m52+gern+lAR6qf6UDy6dfUU44qba7slceGp1HfK9+aQ4qejyK3f7zL9OAvvEnwpwfocElVqfDKq239t7HNWlR07tOfx+GO9l4qU8it6z1Ev0oiuvL9OJ51DVxqPGnXal4Z/9l/nu9p36Djg56nQ67/TiI60v04kFCvH73+d4b1/X8DjhOapR1X+nEV1X4IiXr8o/+oyztvpoukJy1BtH4ImG3+BdTDSDlqeBb8MHBiX5hO2Z8t24Km077xDAdCqxkrO687h2j7pRlbmc5gOja84XXkx4Tpy4vH1RzIwR3qlkvhafoB0Zcjji3F3UmnzR0U9bUgrOUZeqAfYy5G2MuQY6998YstDWQf1QQENi+QNjLkdb1ULbopiPV24Uo9QOfZS4G2EuQ0tTVb+1eiDHVTXFRf4sAI6eT4ItTp14cG/RkZauf2qKDHXVVxxl6oDsTn99KL9EZuXdCK/BGGvi/ri15reO9XR8T6AdEMZR+KG/yGUaP3RaON6uDdlK34NKWavldeoHVVnpaUbqeXlFXZxz17T+XRil+53YjiI4gdlHtGk/6lLGXNcCstbUS+VUwT8LPMdMXCwHY5SnfKcpX43dzU06VRTpycJLvi7HGslwuvQpCdRd7a8wPWh2rq4O7kp/yih59r16is0o/wAWeZGe74k16DZRe6zA6JVac23KTT895Gc48NpNr0NGmnwYyoLmA1OMpxtCq7cr2D7vPukNCklwLxuuIEI0a0eEysdt3qL/AAXiosMoqEcpTUYrvbsUJBJ7nFrzSuXWkbjlHFp+Zxz7Q0cE2692u6KbZx1+2pp20sWv3Td30IPbh2VXqxyhBW/khKnZlWH1bNes0fL19bq68squoqtrh8TVuh0aXtrtHS7oamU1yqJS/wAhXtPRNPe4v0dxKtKlRV6s4w/kzin7S6upFKVOEZd84bmcktTTrNynUeT4uXEI7Kut00LqnCdR9EcVbV16n0KNNftW/qTnVpLhJEZVYc2/wAHFt5OTcud94HC4Nou5MaOot9UFYBXT5hipQd4NxfNOw6qwlxTHTpv7kvUClPtDVxji6l1zlFNj0+0K1/m/GvLcc7lSjxnH8CSr0lwbfogPQn2nb+lTl6yZy1dZqKr+KS9LHJLUv7YpepGVScvqkwrs21bxrojHAYgqEASjBAFAExjMIwQLuMBjBRmFGFk7veGSafwt+QFwKfdH0CEWSl33HU58HvGl/oyAMXlx3epRUm+FuoI8EB8QK+6yZvc58zo0spNb2+p2favUDzY6NvdcrHs+Tdm0dzFuBxy7NmuEkUpdm1IrJ1Lem+50N8Bk2oys3wASGjb4yimF6JJ/VFs5NPUqSrpSnJrfubPSpcAOf3N+EV6Oy3pHdd34mn9JR5/uvkikNMrbyy4jx+kCD0yYPd15HSjcgOdUV5FFRst73C61uOkquLs1HijydBUnKVpTk1ybA9lU4pZSnFJd9yUtXo4XvOUv4o8zUN3td2OR8SD063act608FFc5b2cVWtUrO9WcpPzZK+4PcAMbmwSCAAMDDEDAVgtcZCvgALcwWMzBQsb8h7gSIFbA22YAGsaxjAawLDdwEADBMB//2Q==" x="0" y="114" width="417" height="84" preserveAspectRatio="xMidYMax slice" opacity="0.22"/>
+    <rect x="0" y="100" width="417" height="98" fill="url(#card-fade-1-dark)"/>
+
+    <!-- Top accent bar -->
+    <rect x="20" y="0" width="42" height="2.5" rx="1" fill="#FF6B1A"/>
+
+    <!-- Header row: index + flagship badge + language pill -->
+    <text x="20" y="30" font-family='"JetBrains Mono", "SFMono-Regular", ui-monospace, Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="800" letter-spacing="1" fill="#FF6B1A">02</text>
+    <text x="44" y="30" font-family='"JetBrains Mono", "SFMono-Regular", ui-monospace, Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" font-weight="600" letter-spacing="1" fill="#71717A">REPO</text>
+
+    <!-- Language pill -->
+    <g transform="translate(305, 15)">
+      <rect width="92" height="22" rx="11" fill="#16161A" stroke="#27272A" stroke-width="1"/>
+      <circle cx="11" cy="11" r="3.2" fill="#FF6B1A"/>
+      <text x="20" y="14.5" font-family='"JetBrains Mono", "SFMono-Regular", ui-monospace, Consolas, "Liberation Mono", Menlo, monospace' font-size="10" font-weight="600" fill="#B4B4BC">TypeScript</text>
+    </g>
+
+    <!-- Repo Name -->
+    <text x="20" y="64" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif' font-size="21" font-weight="800" letter-spacing="-0.2" fill="#FAFAFA">Terravex</text>
+
+    <!-- Description -->
+    <text x="20" y="90" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="400" fill="#B4B4BC">3D NASA GIBS satellite observatory, neural</text>
+    <text x="20" y="108" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="400" fill="#B4B4BC">Earth Trend Graph (0.979 AUROC) &amp; 7-node AI</text>
+    <text x="20" y="126" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="400" fill="#B4B4BC">solar microgrid forecaster.</text>
+
+    <!-- Footer divider -->
+    <line x1="20" y1="156" x2="397" y2="156" stroke="#27272A" stroke-width="1"/>
+
+    <!-- Footer stats: Stars, Forks, Updated -->
+    <g transform="translate(20, 177)">
+      <!-- Star icon -->
+      <path d="M5.5 -9.5l1.55 3.14 3.46.5-2.5 2.44.59 3.44-3.1-1.63-3.1 1.63.59-3.44-2.5-2.44 3.46-.5z" fill="#FF6B1A"/>
+      <text x="16" y="-0.5" font-family='"JetBrains Mono", "SFMono-Regular", ui-monospace, Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#FAFAFA">0</text>
+
+      <!-- Fork icon -->
+      <g transform="translate(56, -10)">
+        <circle cx="2.5" cy="2" r="1.6" fill="none" stroke="#71717A" stroke-width="1.2"/>
+        <circle cx="8.5" cy="2" r="1.6" fill="none" stroke="#71717A" stroke-width="1.2"/>
+        <circle cx="5.5" cy="9.5" r="1.6" fill="none" stroke="#71717A" stroke-width="1.2"/>
+        <path d="M2.5 3.8v1.4c0 1.4 3 1.4 3 2.8M8.5 3.8v1.4c0 1.4-3 1.4-3 2.8" fill="none" stroke="#71717A" stroke-width="1.2"/>
+      </g>
+      <text x="72" y="-0.5" font-family='"JetBrains Mono", "SFMono-Regular", ui-monospace, Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="600" fill="#B4B4BC">0</text>
+
+      <rect x="108" y="-12" width="44" height="16" rx="3" fill="rgba(255, 107, 26, 0.14)" stroke="#FF6B1A" stroke-width="0.7"/>
+             <text x="130" y="-1" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", ui-monospace, Consolas, "Liberation Mono", Menlo, monospace' font-size="8.5" font-weight="700" letter-spacing="0.8" fill="#FF6B1A">LIVE</text>
+
+      <text x="377" y="-0.5" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", ui-monospace, Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#71717A">UPD NOV 2026</text>
+    </g>
+  </g>
+</svg>

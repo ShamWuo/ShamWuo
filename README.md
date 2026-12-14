@@ -1,33 +1,37 @@
 <p>
-  <a href="https://github.com/shamwuo">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=shamwuo&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115571967%3Fu%3Da50c6d236f510c7944a78308a95a7163924c46cb%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=shamwuo&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F115571967%3Fu%3Da50c6d236f510c7944a78308a95a7163924c46cb%26v%3D4&amp;mode=light" alt="shamwuo — Architectural Blueprint CAD" width="100%"></picture>
+  <a href="https://github.com/ShamWuo">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/hero-dark.svg"><img src="./gitskin/rendered/hero-light.svg" alt="ShamWuo — Boulder Sunset" width="100%"></picture>
   </a>
 </p>
 
 <p>
-  <a href="https://github.com/shamwuo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shamwuo&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shamwuo&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@shamwuo" height="32"></picture></a>
-  <a href="https://github.com/ShamWuo/Prasic"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shamwuo&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Prasic&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shamwuo&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Prasic&amp;mode=light" alt="Prasic" height="32"></picture></a>
-  <a href="https://github.com/shamwuo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=shamwuo&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=shamwuo&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+  <a href="https://github.com/ShamWuo"><picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/link-github-dark.svg"><img src="./gitskin/rendered/link-github-light.svg" alt="@shamwuo" height="32"></picture></a>
+  <a href="https://www.bluesc.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/link-flagship-dark.svg"><img src="./gitskin/rendered/link-flagship-light.svg" alt="Blueprint Nexus" height="32"></picture></a>
+  <a href="https://samuelwu.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/link-web-dark.svg"><img src="./gitskin/rendered/link-web-light.svg" alt="samuelwu.me" height="32"></picture></a>
+  <a href="https://github.com/ShamWuo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/link-repos-dark.svg"><img src="./gitskin/rendered/link-repos-light.svg" alt="Repositories" height="32"></picture></a>
+  <a href="https://maps.google.com/?q=Boulder,CO"><picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/link-location-dark.svg"><img src="./gitskin/rendered/link-location-light.svg" alt="Boulder, CO" height="32"></picture></a>
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shamwuo&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=shamwuo&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/head-repos-dark.svg"><img src="./gitskin/rendered/head-repos-light.svg" alt="Selected Projects" width="100%"></picture>
 </p>
 
 <p>
-  <a href="https://github.com/ShamWuo/Prasic"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=0&amp;r=Prasic&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=0&amp;r=Prasic&amp;mode=light" alt="Prasic" width="49%"></picture></a>&nbsp;<a href="https://github.com/ShamWuo/Neyro"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=1&amp;r=Neyro&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=1&amp;r=Neyro&amp;mode=light" alt="Neyro" width="49%"></picture></a>
+  <a href="https://github.com/ShamWuo/blueprint-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/card-0-dark.svg"><img src="./gitskin/rendered/card-0-light.svg" alt="Blueprint Nexus" width="49%"></picture></a>&nbsp;<a href="https://github.com/ShamWuo/terravex"><picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/card-1-dark.svg"><img src="./gitskin/rendered/card-1-light.svg" alt="Terravex" width="49%"></picture></a>
 </p>
 
 <p>
-  <a href="https://github.com/ShamWuo/swux"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=2&amp;r=swux&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=2&amp;r=swux&amp;mode=light" alt="swux" width="49%"></picture></a>&nbsp;<a href="https://github.com/ShamWuo/Serify"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=3&amp;r=Serify&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=shamwuo&amp;skin=blueprint-cad&amp;i=3&amp;r=Serify&amp;mode=light" alt="Serify" width="49%"></picture></a>
+  <a href="https://github.com/ShamWuo/vmssh"><picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/card-2-dark.svg"><img src="./gitskin/rendered/card-2-light.svg" alt="vmssh" width="49%"></picture></a>&nbsp;<a href="https://github.com/ShamWuo/frontline-empires"><picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/card-3-dark.svg"><img src="./gitskin/rendered/card-3-light.svg" alt="Frontline Empires" width="49%"></picture></a>
 </p>
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=shamwuo&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=shamwuo&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/head-activity-dark.svg"><img src="./gitskin/rendered/head-activity-light.svg" alt="Contribution Horizon" width="100%"></picture>
 </p>
 
 <p>
-  <a href="https://github.com/shamwuo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=shamwuo&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=shamwuo&amp;skin=blueprint-cad&amp;mode=light" alt="shamwuo's contribution space shooter" width="100%"></picture></a>
+  <a href="https://github.com/ShamWuo">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/activity-dark.svg"><img src="./gitskin/rendered/activity-light.svg" alt="ShamWuo's contribution horizon" width="100%"></picture>
+  </a>
 </p>
 
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shamwuo">GitSkins</a></sub>
+<sub>Boulder Sunset GitSkin · Monochrome + Alpenglow · Self-hosted from Boulder, CO</sub>
