@@ -36,11 +36,11 @@ const projects = [
     url: "https://github.com/ShamWuo/vmssh",
   },
   {
-    repo: "frontline-empires",
-    title: "Frontline Empires",
-    lang: "Web / RTS",
-    desc: "Real-time strategy browser game with live tactical gameplay, deployed on Google Cloud Run.",
-    url: "https://github.com/ShamWuo/frontline-empires",
+    repo: "breakit",
+    title: "breakit",
+    lang: "TypeScript",
+    desc: "Autonomous chaos & exploratory QA monkey for web apps — Playwright reproducers, video proof & MCP server.",
+    url: "https://github.com/ShamWuo/breakit",
   },
 ];
 

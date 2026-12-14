@@ -21,7 +21,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/ShamWuo/vmssh"><picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/card-2-dark.svg"><img src="./gitskin/rendered/card-2-light.svg" alt="vmssh" width="49%"></picture></a>&nbsp;<a href="https://github.com/ShamWuo/frontline-empires"><picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/card-3-dark.svg"><img src="./gitskin/rendered/card-3-light.svg" alt="Frontline Empires" width="49%"></picture></a>
+  <a href="https://github.com/ShamWuo/vmssh"><picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/card-2-dark.svg"><img src="./gitskin/rendered/card-2-light.svg" alt="vmssh" width="49%"></picture></a>&nbsp;<a href="https://github.com/ShamWuo/breakit"><picture><source media="(prefers-color-scheme: dark)" srcset="./gitskin/rendered/card-3-dark.svg"><img src="./gitskin/rendered/card-3-light.svg" alt="breakit" width="49%"></picture></a>
 </p>
 
 <p>
